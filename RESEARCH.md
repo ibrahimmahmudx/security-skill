@@ -49,6 +49,8 @@ A topic being discussed is not proof it was exploited.
 | Machine-speed exfiltration outrunning human/SOC response | LinkedIn experts (Davis/Microsoft, Kumar, Visconti) | incident pattern | rules 3, 12; engine kill switch |
 | Prompt/action logs themselves become sensitive data | LinkedIn experts (INAF, Aiswarya/Microsoft) | operational risk | rule 7: redact logs |
 
+| Multimodal injection: hidden text in images/PDFs, inaudible audio, voice clones, QR codes | LinkedIn experts (Risk AI Council/CSA, Votal, Rice) | PoC | rule 1: every modality is untrusted data |
+
 ## Sources to keep watching
 
 OWASP GenAI (LLM Top 10, Agentic Top 10, Agentic Skills Top 10),
