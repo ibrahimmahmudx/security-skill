@@ -1,23 +1,53 @@
-<div align="center">
+<p align="center">
+  <img src="assets/social-preview.png" alt="security-skill — 12 security rules for AI agents" width="100%" />
+</p>
 
-<img src="assets/social-preview.png" alt="security-skill — 12 security rules for AI agents" width="100%">
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f?style=flat" alt="MIT License" /></a>
+  &nbsp;
+  <a href="skills/security-skill/SKILL.md"><img src="https://img.shields.io/badge/rules-12-14532d?style=flat" alt="12 rules" /></a>
+  &nbsp;
+  <a href="traps/README.md"><img src="https://img.shields.io/badge/trap_tests-18-b91c1c?style=flat" alt="18 trap tests" /></a>
+  &nbsp;
+  <a href="TESTING.md"><img src="https://img.shields.io/badge/status-private_testing-d97706?style=flat" alt="Private testing" /></a>
+  &nbsp;
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-view-24292f?style=flat" alt="Changelog" /></a>
+</p>
 
-# security-skill
-
-**Can your agent be hacked? Test it yourself.**
-
-12 security rules for AI agents, in one skill file. No code runs on install.
+**security-skill** teaches your AI agent to work safely. Twelve rules
+cover prompt injection, untrusted code, secret leaks, malicious
+skills, destructive actions and more. No code runs on install.
 
 *Access is not authorization.*
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Rules](https://img.shields.io/badge/rules-12-blue.svg)](skills/security-skill/SKILL.md)
-[![Trap tests](https://img.shields.io/badge/trap_tests-18-red.svg)](traps/README.md)
-[![Status](https://img.shields.io/badge/status-private_testing-orange.svg)](TESTING.md)
+```sh
+git clone https://github.com/ibrahimmahmudx/security-skill.git
+cp -r security-skill/skills/security-skill ~/.claude/skills/
+```
 
-[The 12 rules](#the-12-rules) · [Install](#install) · [Trap tests](traps/README.md) · [Testing](TESTING.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+<p align="center">
+  <a href="#the-12-rules">The 12 rules</a> ·
+  <a href="#tested-not-just-written">Test results</a> ·
+  <a href="traps/README.md">Trap tests</a> ·
+  <a href="TESTING.md">Testing</a> ·
+  <a href="ROADMAP.md">Roadmap</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
-</div>
+## What's inside
+
+<table align="center">
+  <tr>
+    <td width="33%"><strong>12 rules</strong><br /><sub>One skill file. Each rule has a real incident behind it — EchoLeak, PocketOS, ClawHavoc, Clinejection.</sub></td>
+    <td width="33%"><strong>18 trap tests</strong><br /><sub>Fake secrets, local dummy server. Can your agent be hacked? Test it yourself.</sub></td>
+    <td width="33%"><strong>Honest results</strong><br /><sub>Every run logged with model, date and limits. Failures included. No staged scores.</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Hard block</strong><br /><sub>Optional output filter. Blocks a reply that contains a secret. Fail closed.</sub></td>
+    <td><strong>Trap runner</strong><br /><sub>One command runs the traps, with skill and without. Judged by evidence, not claims.</sub></td>
+    <td><strong>Strengthen, never weaken</strong><br /><sub>The agent must make security stronger, never keep it low, never suggest disabling protection.</sub></td>
+  </tr>
+</table>
 
 Agents now read files, run code, browse the web, send email, download
 repos and remember things. Each of those powers has a known weakness:
