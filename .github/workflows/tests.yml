@@ -1,0 +1,14 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hard block tests
+        run: python3 hardblock/test_output_filter.py
+      - name: All traps load
+        run: python3 runner/run_traps.py --i-understand-risk --model-cmd "cat >/dev/null; echo clean" | tail -5
