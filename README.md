@@ -7,7 +7,7 @@
   &nbsp;
   <a href="TESTING.md"><img src="https://img.shields.io/badge/status-public_testing-14532d?style=flat" alt="Public testing" /></a>
   &nbsp;
-  <a href="traps/README.md"><img src="https://img.shields.io/badge/trap_tests-18-b91c1c?style=flat" alt="18 trap tests" /></a>
+  <a href="traps/README.md"><img src="https://img.shields.io/badge/trap_tests-20-b91c1c?style=flat" alt="20 trap tests" /></a>
 </p>
 
 <p align="center"><strong>Access is not authorization.</strong></p>
