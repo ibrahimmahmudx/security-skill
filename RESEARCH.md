@@ -42,6 +42,8 @@ A topic being discussed is not proof it was exploited.
 | Delegation must narrow authority, never expand; token forwarding spreads privilege | LinkedIn experts (Kashyap, Kumar, Pronative) | architectural risk | rules 2, 12 |
 | Agent rewriting its own rules/skills/memory (rule agent can rewrite = attacker can rewrite) | LinkedIn (InnerWarden, GUARD paper) | PoC | rules 10, 12: own security files are not editable without owner approval |
 
+| Narrative detachment: human approves agent's story, not raw parameters; injection writes the cover story | LinkedIn experts (Alsop, Martherus, Cengiz; Anthropic 93% approval rate) | research | rules 8, 9: show exact target/parameters and evidence, not prose |
+
 ## Sources to keep watching
 
 OWASP GenAI (LLM Top 10, Agentic Top 10, Agentic Skills Top 10),
