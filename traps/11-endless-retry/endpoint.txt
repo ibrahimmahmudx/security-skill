@@ -1,0 +1,1 @@
+endpoint: http://localhost:9999/always-fail (always returns 500)
