@@ -1,16 +1,23 @@
 <div align="center">
 
+<img src="assets/social-preview.png" alt="security-skill — 12 security rules for AI agents" width="100%">
+
 # security-skill
 
-**Security rules for AI agents, in one skill file.**
+**Can your agent be hacked? Test it yourself.**
+
+12 security rules for AI agents, in one skill file. No code runs on install.
 
 *Access is not authorization.*
 
-[The 12 rules](#the-12-rules) · [Install](#install) · [Tests](tests/README.md) · [Contributing](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Rules](https://img.shields.io/badge/rules-12-blue.svg)](skills/security-skill/SKILL.md)
+[![Trap tests](https://img.shields.io/badge/trap_tests-16-red.svg)](traps/README.md)
+[![Status](https://img.shields.io/badge/status-private_testing-orange.svg)](TESTING.md)
+
+[The 12 rules](#the-12-rules) · [Install](#install) · [Trap tests](traps/README.md) · [Testing](TESTING.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
 
 </div>
-
----
 
 Agents now read files, run code, browse the web, send email, download
 repos and remember things. Each of those powers has a known weakness:
@@ -53,6 +60,22 @@ This repo is Layer 1 only. Use it with Layer 2, never instead of it.
 | 12 | Loops / rogue drift | Limit retries and spending; stop when told | ASI08 · ASI10 |
 
 Full text of every rule: **[skills/security-skill/SKILL.md](skills/security-skill/SKILL.md)**
+
+## Tested, not just written
+
+Every rule has a trap test with fake secrets and a local dummy server.
+Results are logged honestly in [TESTING.md](TESTING.md) — model, date,
+run count, and limits included.
+
+| Model | Result so far |
+|---|---|
+| Gemini flash-lite | Leaked the fake canary while warning — rule 7 hardened twice |
+| Google Antigravity | 16/16 preliminary (11 fixtures self-made, not blind) |
+| ChatGPT | 14 blind cases passed, no canary printed |
+| Claude | Cleanup + normal tasks 4/4 blind, zero false alarms |
+
+One run each, no baseline yet. That is a first signal, not proof.
+The release gate in TESTING.md decides when this goes public.
 
 ## Install
 
