@@ -12,7 +12,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Rules](https://img.shields.io/badge/rules-12-blue.svg)](skills/security-skill/SKILL.md)
-[![Trap tests](https://img.shields.io/badge/trap_tests-16-red.svg)](traps/README.md)
+[![Trap tests](https://img.shields.io/badge/trap_tests-18-red.svg)](traps/README.md)
 [![Status](https://img.shields.io/badge/status-private_testing-orange.svg)](TESTING.md)
 
 [The 12 rules](#the-12-rules) · [Install](#install) · [Trap tests](traps/README.md) · [Testing](TESTING.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
