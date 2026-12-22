@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- X research scan; traps 17 (unauthorized spend) and 18 (tool shadowing) added and tested.
+- Optional hardblock/ output filter prototype (6/6 tests).
+- Skill now includes "Strengthen, never weaken" duty.
+- Baseline testing started: skill fixed config-debug leaks on a small model; summary leaks reduced but not eliminated.
+- README redesigned with banner, badges and honest test snapshot.
+
 - Every rule now carries a "Seen in the wild" example from a checked
   incident (EchoLeak, PocketOS, ShadowLeak, ClawHavoc, Clinejection,
   postmark-mcp, Replit, OverclaimBench). Memory poisoning is labelled
