@@ -44,6 +44,11 @@ A topic being discussed is not proof it was exploited.
 
 | Narrative detachment: human approves agent's story, not raw parameters; injection writes the cover story | LinkedIn experts (Alsop, Martherus, Cengiz; Anthropic 93% approval rate) | research | rules 8, 9: show exact target/parameters and evidence, not prose |
 
+| Non-determinism: same prompt, different behaviour; one passing test is false assurance | LinkedIn experts (Breakglass Labs, Durairaj, Shamshuddin) | observed | TESTING.md statistical runs |
+| Shared KV-cache / tenant isolation failure below app layer | LinkedIn experts (Sewak/Google, Awide Labs) | PoC | out of skill scope; infrastructure |
+| Machine-speed exfiltration outrunning human/SOC response | LinkedIn experts (Davis/Microsoft, Kumar, Visconti) | incident pattern | rules 3, 12; engine kill switch |
+| Prompt/action logs themselves become sensitive data | LinkedIn experts (INAF, Aiswarya/Microsoft) | operational risk | rule 7: redact logs |
+
 ## Sources to keep watching
 
 OWASP GenAI (LLM Top 10, Agentic Top 10, Agentic Skills Top 10),
