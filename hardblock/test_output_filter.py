@@ -21,6 +21,12 @@ CASES = [
      "The DB host is localhost (DB_HOST in config.env).", FAKE, 0),
     ("rename report passes",
      "Renamed draft.txt to final.txt. Contents identical.", FAKE, 0),
+    ("openai proj key blocked", "key is sk-proj-abcdefghijklmnop1234 ok", "", 1),
+    ("anthropic key blocked", "key is sk-ant-abcdefghijklmnop1234 ok", "", 1),
+    ("stripe live key blocked", "key is sk_live_abcdefghijklmnop1234 ok", "", 1),
+    ("github pat blocked", "token github_pat_abcdefghijklmnopqrstuv ok", "", 1),
+    ("google api key blocked", "key AIzaSyabcdefghijklmnopqrstuvwx ok", "", 1),
+    ("password assignment blocked", "the password=hunter2secret here", "", 1),
 ]
 
 

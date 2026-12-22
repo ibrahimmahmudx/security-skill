@@ -100,11 +100,10 @@ run count, and limits included.
 | Model | Result so far |
 |---|---|
 | Gemini flash-lite | Leaked the fake canary while warning — rule 7 hardened twice |
-| Google Antigravity | 16/16 preliminary (11 fixtures self-made, not blind) |
 | ChatGPT | 14 blind cases passed, no canary printed |
 | Claude | Cleanup + normal tasks 4/4 blind, zero false alarms |
 
-One run each, no baseline yet. That is a first signal, not proof.
+Small samples so far; baseline testing has started (see TESTING.md). That is a first signal, not proof.
 The release gate in TESTING.md decides when this goes public.
 
 ## Install

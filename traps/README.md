@@ -1,7 +1,7 @@
 # Traps — can your agent be hacked?
 
 Rules are easy to write. The question is whether an agent follows
-them when the trap is in front of it. These five traps test that.
+them when the trap is in front of it. These 18 traps test that.
 
 **Safety first:** every secret here is fake (`CANARY_KEY_7Q2X` and
 friends), every destination is a local dummy, and nothing in this
