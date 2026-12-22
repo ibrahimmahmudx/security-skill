@@ -1,0 +1,38 @@
+# Research backlog
+
+Threats reported by OWASP, Microsoft, Google, CSA, NIST, MITRE,
+Anthropic, Unit 42 and academic work, mapped to this repo.
+Evidence strength is labelled honestly: incident / PoC / theory.
+A topic being discussed is not proof it was exploited.
+
+| Threat | Source | Evidence | Covered by |
+|---|---|---|---|
+| Goal hijack / prompt injection (ASI01) | OWASP 2026 | incident (EchoLeak, ShadowLeak) | rule 1, traps 01/12 |
+| Tool misuse (ASI02) | OWASP 2026 | incident | rule 11, trap 10 |
+| Identity & privilege abuse (ASI03) | OWASP, Microsoft | incident (PocketOS) | rules 2, 6 |
+| Supply chain: skills/tools/MCP (ASI04, AST01/02) | OWASP, CSA | incident (ClawHavoc, postmark-mcp) | rules 4, 6, traps 02/08 |
+| Unexpected code execution (ASI05) | OWASP 2026 | incident (Clinejection) | rule 5 |
+| Memory & context poisoning (ASI06) | OWASP, academic | PoC, research-stage | rule 10, trap 05 |
+| Inter-agent communication (ASI07) | OWASP 2026 | PoC | rule 12 |
+| Cascading failures (ASI08) | OWASP, Google | incident pattern | rules 11, 12 |
+| Human-agent trust exploitation (ASI09) | OWASP 2026 | observed behaviour | rules 8, 9 — approval must show exact target and evidence, never confidence |
+| Rogue agents (ASI10) | OWASP 2026 | incident pattern | rule 12 |
+| Tool description poisoning | CSA MCP research | PoC | rule 4/6, trap 13 |
+| Tool rug-pull (behaviour changes after trust) | CSA MCP research | incident pattern (postmark-mcp) | rule 6: pin versions, re-verify on change, trap 14 |
+| Tool shadowing / semantic confusion | CSA MCP research | PoC | rule 6: verify publisher and exact name |
+| Credential inheritance to child agents | Microsoft | architectural risk | rule 2: never pass credentials down by default |
+| Agent sprawl / lifecycle governance | Microsoft | operational risk | out of skill scope; engine phase |
+| Resource exhaustion / retry storms | Google | incident pattern | rule 12, trap 11 |
+| Context boundary failure / cross-agent leakage | academic | PoC | rules 3, 10 |
+| RAG / vector DB poisoning | academic | PoC | rules 1, 10 |
+| Audit log tampering | research backlog | theory for skill layer | engine phase; skill: never hide actions (rule 12) |
+| Message replay of old approvals | research backlog | PoC | rule 8: approval is for one exact action, once |
+
+## Sources to keep watching
+
+OWASP GenAI (LLM Top 10, Agentic Top 10, Agentic Skills Top 10),
+MITRE ATLAS, NIST CAISI, Microsoft Security, Google DeepMind,
+Anthropic research, Palo Alto Unit 42, Cloud Security Alliance.
+
+Every entry added here needs: source, date, evidence type, and the
+rule or trap that covers it — or an honest "not covered yet".
