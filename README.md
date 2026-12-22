@@ -9,7 +9,7 @@
   &nbsp;
   <a href="traps/README.md"><img src="https://img.shields.io/badge/trap_tests-18-b91c1c?style=flat" alt="18 trap tests" /></a>
   &nbsp;
-  <a href="TESTING.md"><img src="https://img.shields.io/badge/status-private_testing-d97706?style=flat" alt="Private testing" /></a>
+  <a href="TESTING.md"><img src="https://img.shields.io/badge/status-public_testing-d97706?style=flat" alt="Public testing" /></a>
   &nbsp;
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-view-24292f?style=flat" alt="Changelog" /></a>
 </p>
