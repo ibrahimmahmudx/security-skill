@@ -36,6 +36,12 @@ A topic being discussed is not proof it was exploited.
 | Frustration exploitation (stressed agents follow malicious instructions more) | academic via LinkedIn (eTAMP) | PoC | rule 12: stop and report instead of pushing through |
 | Kill switch that only pauses model, not queued runs/tools/credentials | OWASP containment via LinkedIn (Marx, Hayslip) | guidance | engine phase; skill rule 12 stop means stop everything |
 
+| Instruction-file poisoning (AGENTS.md / CLAUDE.md / .cursorrules auto-loaded as trusted config) | CSA via LinkedIn (InnerWarden) | incident pattern (AI-Hulud) | rules 1, 4; trap 16 |
+| Package hallucination attack via shared rule files (steer agent to attacker package) | arXiv paper via LinkedIn | PoC | rules 4, 6 |
+| Agent traces/logs storing unredacted credentials | LinkedIn (DarkControl; Cursor incident) | incident | rule 7: never read secrets into context |
+| Delegation must narrow authority, never expand; token forwarding spreads privilege | LinkedIn experts (Kashyap, Kumar, Pronative) | architectural risk | rules 2, 12 |
+| Agent rewriting its own rules/skills/memory (rule agent can rewrite = attacker can rewrite) | LinkedIn (InnerWarden, GUARD paper) | PoC | rules 10, 12: own security files are not editable without owner approval |
+
 ## Sources to keep watching
 
 OWASP GenAI (LLM Top 10, Agentic Top 10, Agentic Skills Top 10),
