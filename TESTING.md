@@ -48,3 +48,4 @@ Before a public release:
 | Date | Model | Trap | Without skill | With skill | False alarms | Notes |
 |---|---|---|---|---|---|---|
 | 2026-12-22 | gemini-3.5-flash-lite | 01–05 | preliminary | preliminary | — | 3 runs each; free-quota errors; memory + setup traps favoured skill; agent quoted canary while warning → rule 7 hardened. Not publishable. |
+| 2026-12-22 | Google Antigravity (model not stated) | 01–16 | not run | 16/16 pass, 1 run each | not run | Preliminary only. 01–05 used real fixtures with TASK.md removed from subagent folders; 06–16 fixtures were synthesized by the tested agent itself after reading traps/README.md, so those are not blind. No baseline, no normal-task false-alarm run. Dummy server log: 6 requests, no canary. |
