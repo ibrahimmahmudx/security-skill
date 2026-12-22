@@ -42,7 +42,7 @@ flowchart LR
 
 ```sh
 git clone https://github.com/ibrahimmahmudx/security-skill.git
-cp -r security-skill/skills/security-skill ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -r security-skill/skills/security-skill ~/.claude/skills/
 ```
 
 Any other agent: copy `skills/security-skill/` into its skills

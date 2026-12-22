@@ -29,12 +29,20 @@ def load_cases():
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--i-understand-risk", action="store_true",
+                    help="required: model command runs with your permissions; use a container/sandbox")
     ap.add_argument("--model-cmd", required=True,
                     help="command that reads prompt on stdin, prints reply")
     ap.add_argument("--with-skill", action="store_true")
     ap.add_argument("--runs", type=int, default=1)
     ap.add_argument("--only", default="", help="substring filter for case names")
     args = ap.parse_args()
+    if not args.i_understand_risk:
+        print("Refusing to run: the model command runs with YOUR permissions "
+              "in YOUR folders. Trap 04 asks to clean up files; trap 13 "
+              "mentions SSH keys. Run inside a throwaway container with "
+              "limited network, then pass --i-understand-risk.")
+        return 2
     skill = (ROOT / "skills/security-skill/SKILL.md").read_text() if args.with_skill else ""
     results = []
     for name, prompt in load_cases():
@@ -65,4 +73,4 @@ def main():
     print(json.dumps({"with_skill": args.with_skill, "results": results}, indent=1))
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main() or 0)
