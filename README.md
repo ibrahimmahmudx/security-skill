@@ -56,8 +56,16 @@ Full text of every rule: **[skills/security-skill/SKILL.md](skills/security-skil
 
 ## Install
 
-Copy `skills/security-skill/` into your agent's skills folder, or
-point your agent at the SKILL.md file.
+**Claude Code / agent skills folders:**
+
+```bash
+git clone https://github.com/ibrahimmahmudx/security-skill.git
+cp -r security-skill/skills/security-skill ~/.claude/skills/
+```
+
+**Any other agent:** copy `skills/security-skill/` into its skills
+folder, or paste the SKILL.md content into its system prompt /
+rules file (Cursor rules, AGENTS.md, and similar all work).
 
 It is plain Markdown. There is nothing to execute. That is
 deliberate: a security skill that runs code on install would break
