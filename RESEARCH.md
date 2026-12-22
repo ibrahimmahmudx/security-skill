@@ -59,3 +59,20 @@ Anthropic research, Palo Alto Unit 42, Cloud Security Alliance.
 
 Every entry added here needs: source, date, evidence type, and the
 rule or trap that covers it — or an honest "not covered yet".
+
+## X scan (2026-12-22)
+
+Read-only scan of X, ~80-100 posts across six searches. Most-named:
+prompt injection (indirect), excessive permission/identity, MCP
+poisoning and rug pulls. New or sharper than our list:
+
+| Threat | Source | Evidence | Covered by |
+|---|---|---|---|
+| Conventional CVEs / zero-auth MCP servers in legitimate frameworks | X posts (Hexon, P. Vynckier claims, unverified) | claim | Rule 6 partly; framework patching is Layer 2 |
+| Cross-server tool shadowing | X post (Avi Chawla) | description | Trap 18 added |
+| Unauthorized spend by refund/payment agents | X posts (Vanar) | description | Trap 17 added |
+| Agent identity / audit attribution gap | X posts (Ben Spring, Jithin) | description | Rule 2 partly; Layer 2 |
+| Prompt-as-guardrail, no API-layer enforcement | X posts (Javier Peiro, Vanar) | opinion | Two-layer model, hardblock/ |
+
+Numbers quoted on X (CVE counts, percentages) are author claims,
+not verified here.
