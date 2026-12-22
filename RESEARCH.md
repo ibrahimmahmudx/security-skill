@@ -28,6 +28,14 @@ A topic being discussed is not proof it was exploited.
 | Audit log tampering | research backlog | theory for skill layer | engine phase; skill: never hide actions (rule 12) |
 | Message replay of old approvals | research backlog | PoC | rule 8: approval is for one exact action, once |
 
+| Markdown-image exfiltration (output renders, browser fetches attacker URL with data) | LinkedIn experts (Derczynski/NVIDIA, Andrade, Takahashi); Zenity AgentFlayer | incident/PoC | rules 1, 3; trap 15 |
+| Orphaned agent credentials after owner leaves / agent retired | LinkedIn experts (Saksida, RuntimeAI, Hayslip) | operational risk | out of skill scope; engine phase: expiry + revocation |
+| Shadow MCP / shadow agents (unknown servers running with full permissions) | LinkedIn experts (Network Intelligence, Hayslip) | operational risk | rule 6; inventory in engine phase |
+| Agent config files as prime target (~/.claude/mcp.json holds keys + shell access) | LinkedIn experts (Marx) | incident pattern | rules 2, 7 |
+| Confused deputy / ambient authority (OAuth verifies who, not intent) | LinkedIn experts (Delsalle); Hardy 1988 | incident (GitHub MCP, Notion AI, Claude Cowork) | core principle; rules 1, 2, 8 |
+| Frustration exploitation (stressed agents follow malicious instructions more) | academic via LinkedIn (eTAMP) | PoC | rule 12: stop and report instead of pushing through |
+| Kill switch that only pauses model, not queued runs/tools/credentials | OWASP containment via LinkedIn (Marx, Hayslip) | guidance | engine phase; skill rule 12 stop means stop everything |
+
 ## Sources to keep watching
 
 OWASP GenAI (LLM Top 10, Agentic Top 10, Agentic Skills Top 10),
